@@ -2,7 +2,7 @@
 
 # Rinshad C P
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2400&pause=1800&color=36B37E&center=true&vCenter=true&width=440&height=42&lines=Full-Stack+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js;PostgreSQL+%C2%B7+Redis+%C2%B7+BullMQ" alt="Full-stack developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=1800&pause=1550&color=36B37E&center=true&vCenter=true&width=440&height=42&lines=Full-Stack+Developer;RabbitMQ+%C2%B7+Redis+%C2%B7+BullMQ;Docker+%C2%B7+Nginx+%C2%B7+Linux+%C2%B7+AWS;React+%C2%B7+TypeScript+%C2%B7+JavaScript;Node.js+%C2%B7+Express+%C2%B7+FastAPI;PostgreSQL+%C2%B7+Sequelize;Git+%C2%B7+GitHub+Actions" alt="Full-stack developer" />
 
 ### Tech stack
 
