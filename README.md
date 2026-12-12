@@ -8,7 +8,7 @@
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,fastapi,postgres,sequelize,redis,rabbitmq,docker,nginx,linux,aws,git,githubactions&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Node.js, Express, FastAPI, PostgreSQL, Sequelize, Redis, RabbitMQ, Docker, Nginx, Linux, AWS, Git and GitHub Actions" />
 
-### GitHub streak
+### <img src="./streak-heading.svg" width="495" alt="GitHub streak" />
 
 <img src="https://streak-stats.demolab.com/?user=rinshadcpDev&theme=github-dark" alt="Total contributions, current streak and longest streak" />
 
