@@ -1,21 +1,17 @@
+<div align="center">
+
 # Rinshad C P
 
-**Full-stack developer · ERP systems & SAP integrations**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2400&pause=1800&color=36B37E&center=true&vCenter=true&width=440&height=42&lines=Full-Stack+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js;PostgreSQL+%C2%B7+Redis+%C2%B7+BullMQ" alt="Full-stack developer" />
 
-I build software that tracks inventory from purchase order to point of sale. My work spans React interfaces, Node.js APIs and PostgreSQL.
+### Tech stack
 
-![TypeScript, React, Node.js, Express, PostgreSQL and Redis](https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,redis&theme=dark)
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,sequelize,postgres,redis&theme=dark" alt="TypeScript, JavaScript, React, Node.js, Express, Sequelize, PostgreSQL and Redis" />
 
-### What I work on
+### GitHub streak
 
-- **Inventory** — I build workflows for receiving goods, transferring stock between locations and reconciling physical counts.
-- **SAP integrations** — I work on keeping orders in sync and preventing duplicate documents when a request is retried.
-- **Performance** — I tune PostgreSQL queries and use Redis and BullMQ to process sales and reports in the background.
+<img src="https://streak-stats.demolab.com/?user=rinshadcpDev&theme=github-dark" alt="Total contributions, current streak and longest streak" />
 
-I’m currently learning how to deploy and troubleshoot Node.js services on **Kubernetes**.
+[Contribution history](https://github.com/rinshadcpDev?tab=overview#year-list-container) · [Achievements](https://github.com/rinshadcpDev?tab=achievements)
 
-### GitHub activity
-
-![Total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=rinshadcpDev&theme=github-dark)
-
-[View contribution history](https://github.com/rinshadcpDev?tab=overview#year-list-container) · [Achievements](https://github.com/rinshadcpDev?tab=achievements)
+</div>
