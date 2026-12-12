@@ -6,7 +6,7 @@
 
 ### Tech stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,sequelize,postgres,redis&theme=dark" alt="TypeScript, JavaScript, React, Node.js, Express, Sequelize, PostgreSQL and Redis" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,fastapi,postgres,sequelize,redis,rabbitmq,docker,nginx,linux,aws,git,githubactions&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Node.js, Express, FastAPI, PostgreSQL, Sequelize, Redis, RabbitMQ, Docker, Nginx, Linux, AWS, Git and GitHub Actions" />
 
 ### GitHub streak
 
